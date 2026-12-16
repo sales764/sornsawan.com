@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sornsawan : applications mobiles, du code aux stores</title>
+<meta name="description" content="Société enregistrée en Thaïlande, 5 applications sur l&#x27;App Store et Google Play. Ventes intégrées, backend Firebase, corrections et traduction.">
+<link rel="canonical" href="https://sornsawan.com/fr/"><link rel="alternate" hreflang="th" href="https://sornsawan.com/"><link rel="alternate" hreflang="en" href="https://sornsawan.com/en/"><link rel="alternate" hreflang="fr" href="https://sornsawan.com/fr/"><link rel="alternate" hreflang="x-default" href="https://sornsawan.com/en/">
+<meta property="og:title" content="Sornsawan : applications mobiles, du code aux stores"><meta property="og:description" content="Société enregistrée en Thaïlande, 5 applications sur l&#x27;App Store et Google Play. Ventes intégrées, backend Firebase, corrections et traduction."><meta property="og:url" content="https://sornsawan.com/fr/"><meta property="og:type" content="website">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<style>@font-face {
+  font-family: 'Anuphan';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/anuphan-thai.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: 'Anuphan';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/anuphan-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Anuphan';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/anuphan-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*{box-sizing:border-box;min-width:0;margin:0}
+:root{color-scheme:light;--y:#ffc61a;--ink:#14171c;--g:#12503c;--soft:#4a4f57}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{background:#fff;color:var(--ink);font:17px/1.6 Anuphan,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}a:focus-visible{outline:3px solid #0a5cff;outline-offset:3px;border-radius:4px}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
+h1,h2{line-height:1.2;text-wrap:balance}h1{font-size:clamp(34px,5vw,58px);font-weight:700}
+:lang(en) h1,:lang(fr) h1{line-height:1.08}
+h2{font-size:clamp(27px,3.4vw,40px);font-weight:700;margin-bottom:clamp(24px,3vw,44px);max-width:22em}
+h3{font-size:20px;line-height:1.35}
+.top{background:var(--y);overflow:hidden}
+header{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding:14px max(5vw,18px)}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header a:hover{text-decoration:underline;text-underline-offset:5px}
+.logo{font-size:23px;font-weight:700;margin-right:auto}nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav [aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.hero{padding:clamp(24px,4vw,56px) max(5vw,18px) 0;text-align:center}
+.hero h1{max-width:17em;margin:auto}.hero p{max-width:41em;margin:20px auto 26px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;margin:5px}
+.btn:hover{background:#333941}.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.alt:hover{color:#fff}
+.fan{display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,1.6vw,22px);margin-top:clamp(28px,4vw,52px);height:clamp(250px,33vw,430px)}
+.fan img{flex:none;width:clamp(112px,16.5vw,218px);aspect-ratio:9/19.5;object-fit:cover;object-position:top;border:clamp(4px,.5vw,7px) solid var(--ink);border-bottom:0;border-radius:clamp(18px,2.2vw,30px) clamp(18px,2.2vw,30px) 0 0;align-self:flex-start;box-shadow:0 14px 34px #7a570055}
+.fan img:nth-child(1),.fan img:nth-child(5){margin-top:clamp(60px,8vw,104px)}.fan img:nth-child(2),.fan img:nth-child(4){margin-top:clamp(28px,3.6vw,48px)}
+.app{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding:22px 0;border-top:1px solid #d9dbdf}
+.app img{width:72px;border-radius:17px}.app p{color:var(--soft);max-width:38em}
+.links{display:flex;flex-wrap:wrap;gap:0 20px}.links a{font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.links a:hover{color:var(--g)}
+.green{background:var(--g);color:#fff}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}.nums b{display:block;font-size:clamp(50px,8vw,104px);line-height:1;color:var(--y);margin-bottom:10px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 60px}
+dl div{padding:18px 0;border-top:1px solid #d9dbdf}dl div:first-child{border:0;padding-top:4px}dt{font-size:20px;font-weight:600}dd{margin:2px 0 0;color:var(--soft)}
+.how{background:#f2f1ed}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;padding:0;list-style:none}.steps p{color:var(--soft);margin-top:6px}
+.con{background:var(--y)}.con h2{margin-bottom:12px}.con p{margin-bottom:22px;font-size:18px}.mail{font-size:clamp(20px,3.6vw,38px);font-weight:700;text-underline-offset:7px;text-decoration-thickness:2px}
+footer{background:var(--ink);color:#fff;padding:30px max(5vw,18px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:6px 34px;justify-content:space-between}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:minmax(0,1fr)}
+.app{grid-template-columns:56px minmax(0,1fr);align-items:start;gap:4px 16px}.app img{width:56px;border-radius:13px}.links{grid-column:2}header{gap:0 10px}header nav:first-of-type{display:none}nav{gap:0 14px}header a{font-size:16px}.logo{font-size:21px}
+.fan img:nth-child(1),.fan img:nth-child(5){display:none}.fan{height:min(56vw,300px)}.fan img{width:29vw;max-width:150px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top">
+<header><a class="logo" href="../fr/index.html">Sornsawan</a><nav><a href="#apps">Nos applications</a><a href="#services">Services</a><a href="#contact">Contact</a></nav><nav aria-label="Language"><a href="../index.html" lang="th" hreflang="th">ไทย</a><a href="../en/index.html" lang="en" hreflang="en">English</a><a href="../fr/index.html" lang="fr" hreflang="fr" aria-current=true>Français</a></nav></header>
+<div class="hero"><h1>Nous créons des applications mobiles et les publions sur les stores</h1><p>SORNSAWAN LIMITED est une société enregistrée en Thaïlande. Nous gérons 5 applications à nous sur l&#x27;App Store et Google Play, et nous mettons cette expérience à votre service.</p><a class="btn" href="mailto:sales@sornsawan.com">Nous écrire</a><a class="btn alt" href="#apps">Voir nos applications</a><div class="fan"><img src="../img/sawhorse.webp" alt="Sawhorse" width="400" height="866"><img src="../img/rta.webp" alt="RTA Pro" width="400" height="866"><img src="../img/resq.webp" alt="RESQ+" width="400" height="866"><img src="../img/saaq.webp" alt="Québec Driving Tests" width="400" height="866"><img src="../img/belote.webp" alt="Compteur Belote Coinche Tarot" width="400" height="866"></div></div>
+</div>
+<main>
+<section class="band" id="apps"><div class="in"><h2>5 applications créées et gérées par nous</h2><div class="app"><img src="../img/resq-icon.webp" alt="" width="72" height="72"><div><h3>RESQ+</h3><p>Un seul SOS prévient tous vos contacts d&#x27;urgence. Avec des guides de premiers secours. Sur téléphone, Wear OS et Apple Watch.</p></div><div class="links"><a href="https://apps.apple.com/app/id6819823803" aria-label="RESQ+, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.firstaidkit.resq" aria-label="RESQ+, Google Play">Google Play</a><a href="https://resqapps.com">Site web</a></div></div><div class="app"><img src="../img/rta-icon.webp" alt="" width="72" height="72"><div><h3>RTA Pro</h3><p>Un analyseur de spectre audio en temps réel pour les techniciens du son.</p></div><div class="links"><a href="https://apps.apple.com/app/id6821619401" aria-label="RTA Pro, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.sornsawan.spectrarta" aria-label="RTA Pro, Google Play">Google Play</a></div></div><div class="app"><img src="../img/sawhorse-icon.webp" alt="" width="72" height="72"><div><h3>Sawhorse</h3><p>Des calculatrices de chantier pour les charpentiers et les autres métiers.</p></div><div class="links"><a href="https://apps.apple.com/app/id6824632925" aria-label="Sawhorse, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.sornsawan.tradecalc" aria-label="Sawhorse, Google Play">Google Play</a></div></div><div class="app"><img src="../img/saaq-icon.webp" alt="" width="72" height="72"><div><h3>Québec Driving Tests</h3><p>Entraînement aux examens théoriques de conduite du Québec. Application indépendante de la SAAQ.</p></div><div class="links"><a href="https://apps.apple.com/app/id6822422526" aria-label="Québec Driving Tests, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.sornsawan.examensconduite" aria-label="Québec Driving Tests, Google Play">Google Play</a></div></div><div class="app"><img src="../img/belote-icon.webp" alt="" width="72" height="72"><div><h3>Compteur Belote Coinche Tarot</h3><p>Un compteur de points pour les jeux de cartes français.</p></div><div class="links"><a href="https://apps.apple.com/app/id6829788164" aria-label="Compteur Belote Coinche Tarot, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.sornsawan.rebelote" aria-label="Compteur Belote Coinche Tarot, Google Play">Google Play</a></div></div></div></section>
+<section class="band green"><div class="in"><h2>Ce que nous proposons tourne déjà dans RESQ+</h2><div class="nums"><p><b>170+</b>pays avec un prix réglé sur Google Play</p><p><b>40+</b>fonctions serveur Firebase</p><p><b>3</b>langues : thaï, anglais, français</p></div></div></section>
+<section class="band" id="services"><div class="in two"><h2>Ce que nous pouvons faire pour vous</h2><dl><div><dt>Ventes dans l&#x27;application</dt><dd>Abonnements, achats uniques, essais gratuits et prix réglés pays par pays.</dd></div><div><dt>Backend Firebase</dt><dd>Connexion, base de données, règles de sécurité, notifications et statistiques d&#x27;usage.</dd></div><div><dt>Corrections d&#x27;applications</dt><dd>Bugs, refus des stores et politiques de confidentialité.</dd></div><div><dt>Comptes développeur d&#x27;entreprise</dt><dd>Nous préparons le dossier et le numéro D-U-N-S pour Apple et Google. Les comptes sont à vous.</dd></div><div><dt>Traduction d&#x27;applications et de documents</dt><dd>Thaï, anglais et français.</dd></div></dl></div></section>
+<section class="band how"><div class="in"><h2>Notre façon de travailler</h2><ol class="steps"><li><h3>D&#x27;abord, on se met d&#x27;accord</h3><p>Vous recevez par écrit le contenu, le prix et la date de livraison.</p></li><li><h3>Création et tests</h3><p>Nous développons avec Claude Opus 5.5 dans Claude Code, puis testons les applications sur de vrais appareils.</p></li><li><h3>Livraison</h3><p>Vous recevez le code et le mode d&#x27;emploi. Vos comptes et mots de passe restent chez vous.</p></li></ol></div></section>
+<section class="band con" id="contact"><div class="in"><h2>Dites-nous ce qu&#x27;il manque à votre application</h2><p>Nous sommes une équipe thaïlandaise et française. Écrivez-nous en thaï, en anglais ou en français.</p><a class="mail" href="mailto:sales@sornsawan.com">sales@sornsawan.com</a></div></section>
+</main>
+<footer><div class="in"><span>© 2026 SORNSAWAN LIMITED. Société enregistrée en Thaïlande</span><span>Ce site n'utilise pas de cookies et ne suit pas ses visiteurs.</span></div></footer>
+</body>
+</html>
